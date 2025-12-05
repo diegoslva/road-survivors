@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsw3hgeer6mky"]
+
+[ext_resource type="PackedScene" uid="uid://dcbea0frt83qi" path="res://car.tscn" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://cogqs6j8483us" path="res://assets/grounds/ground-3.png" id="1_fj7yv"]
+
+[node name="Word" type="Node2D"]
+
+[node name="background" type="Sprite2D" parent="."]
+texture_filter = 2
+texture_repeat = 2
+texture = ExtResource("1_fj7yv")
+region_enabled = true
+region_rect = Rect2(0, 0, 5000, 5000)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_f3sb7")]

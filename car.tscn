@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dcbea0frt83qi"]
+
+[ext_resource type="Script" uid="uid://dnm068mgd4l2o" path="res://car.gd" id="1_uoj53"]
+[ext_resource type="Texture2D" uid="uid://d3ggv7baesjt2" path="res://car.png" id="2_k61xc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_06lh1"]
+size = Vector2(16, 11)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_uoj53")
+
+[node name="car-skin" type="Sprite2D" parent="."]
+position = Vector2(0, -1.1920929e-07)
+rotation = -1.5692734
+scale = Vector2(0.22221817, 0.22221813)
+texture = ExtResource("2_k61xc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_06lh1")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2.5, 2.5)
+limit_smoothed = true
